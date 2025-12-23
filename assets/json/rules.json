@@ -1,0 +1,107 @@
+[
+  {
+    "rule_id": "r1",
+    "conditions": ["f1"],
+    "recommendations": ["Engineering", "Accounting", "Data Analyst"],
+    "confidence": 0.7,
+    "description": "Good at math suggests analytical careers"
+  },
+  {
+    "rule_id": "r2",
+    "conditions": ["f2"],
+    "recommendations": ["Graphic Designer", "UI/UX Designer"],
+    "confidence": 0.7,
+    "description": "Design skills point to creative visual careers"
+  },
+  {
+    "rule_id": "r3",
+    "conditions": ["f3"],
+    "recommendations": ["Teacher", "Healthcare Professional", "Counselor"],
+    "confidence": 0.7,
+    "description": "Enjoys helping people indicates service-oriented careers"
+  },
+  {
+    "rule_id": "r4",
+    "conditions": ["f4"],
+    "recommendations": ["Software Developer", "IT Specialist", "Systems Administrator"],
+    "confidence": 0.7,
+    "description": "Technology interest suggests IT-related careers"
+  },
+  {
+    "rule_id": "r5",
+    "conditions": ["f5"],
+    "recommendations": ["Marketing Specialist", "Sales Representative", "Public Relations"],
+    "confidence": 0.7,
+    "description": "Communication skills are essential for people-facing roles"
+  },
+  {
+    "rule_id": "r6",
+    "conditions": ["f1", "f4"],
+    "recommendations": ["Software Engineer", "Data Scientist", "Engineering"],
+    "confidence": 0.85,
+    "description": "Math + technology: ideal for software development and data science"
+  },
+  {
+    "rule_id": "r7",
+    "conditions": ["f2", "f4"],
+    "recommendations": ["UI/UX Designer", "Web Designer", "Digital Artist"],
+    "confidence": 0.85,
+    "description": "Design + technology: perfect for digital design roles"
+  },
+  {
+    "rule_id": "r8",
+    "conditions": ["f3", "f5"],
+    "recommendations": ["Teacher", "Customer Service Manager", "Counselor", "Social Worker"],
+    "confidence": 0.85,
+    "description": "Helping + communication: excellent for teaching and counseling"
+  },
+  {
+    "rule_id": "r9",
+    "conditions": ["f1", "f5"],
+    "recommendations": ["Business Analyst", "Financial Advisor", "Management Consultant"],
+    "confidence": 0.85,
+    "description": "Math + communication: suited for business analytics and finance"
+  },
+  {
+    "rule_id": "r10",
+    "conditions": ["f2", "f5"],
+    "recommendations": ["Marketing Manager", "Content Creator", "Brand Strategist"],
+    "confidence": 0.85,
+    "description": "Design + communication: ideal for marketing and advertising"
+  },
+  {
+    "rule_id": "r11",
+    "conditions": ["f1", "f2", "f4"],
+    "recommendations": ["Product Designer", "Game Developer", "Creative Technologist"],
+    "confidence": 0.9,
+    "description": "Math + design + technology: perfect blend for product and game design"
+  },
+  {
+    "rule_id": "r12",
+    "conditions": ["f3", "f4", "f5"],
+    "recommendations": ["IT Support Specialist", "Technical Training Specialist", "Customer Success Manager"],
+    "confidence": 0.9,
+    "description": "Helping + technology + communication: great for IT support and training"
+  },
+  {
+    "rule_id": "r13",
+    "conditions": ["f1", "f3", "f5"],
+    "recommendations": ["STEM Teacher", "Educational Consultant", "Corporate Trainer"],
+    "confidence": 0.9,
+    "description": "Math + helping + communication: excellent for teaching in technical fields"
+  },
+  {
+    "rule_id": "r14",
+    "conditions": ["f2", "f3"],
+    "recommendations": ["Art Therapist", "Creative Director", "UX Researcher"],
+    "confidence": 0.8,
+    "description": "Design + helping: combines creativity with human-centered approach"
+  },
+  {
+    "rule_id": "r15",
+    "conditions": ["f1", "f2"],
+    "recommendations": ["Architect", "Industrial Designer", "Data Visualization Specialist"],
+    "confidence": 0.8,
+    "description": "Math + design: requires both analytical and creative thinking"
+  }
+]

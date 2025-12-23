@@ -1,0 +1,341 @@
+{
+  "version": "1.0",
+  "last_updated": "2025-01-01",
+  "categories": [
+    {
+      "name": "Technology & Engineering",
+      "description": "Careers focused on technology, software, and engineering solutions",
+      "careers": [
+        {
+          "name": "Software Engineer",
+          "description": "Design, develop, and maintain software applications and systems",
+          "required_skills": ["Programming", "Problem-solving", "Mathematics", "Technology"],
+          "education": "Bachelor's in Computer Science or related field",
+          "salary_range": "$70,000 - $150,000+"
+        },
+        {
+          "name": "Software Developer",
+          "description": "Create and test software programs for various applications",
+          "required_skills": ["Programming", "Technology", "Logical thinking"],
+          "education": "Bachelor's in Computer Science or Bootcamp",
+          "salary_range": "$60,000 - $130,000"
+        },
+        {
+          "name": "Data Scientist",
+          "description": "Analyze complex data to help organizations make better decisions",
+          "required_skills": ["Mathematics", "Statistics", "Programming", "Analysis"],
+          "education": "Bachelor's or Master's in Data Science, Statistics, or CS",
+          "salary_range": "$80,000 - $160,000+"
+        },
+        {
+          "name": "Engineering",
+          "description": "Apply scientific and mathematical principles to solve technical problems",
+          "required_skills": ["Mathematics", "Problem-solving", "Technical drawing", "Physics"],
+          "education": "Bachelor's in Engineering (various specializations)",
+          "salary_range": "$65,000 - $140,000"
+        },
+        {
+          "name": "IT Specialist",
+          "description": "Manage and support computer systems and networks",
+          "required_skills": ["Technology", "Problem-solving", "Technical support"],
+          "education": "Associate's or Bachelor's in IT",
+          "salary_range": "$50,000 - $100,000"
+        },
+        {
+          "name": "Systems Administrator",
+          "description": "Maintain and configure computer systems and servers",
+          "required_skills": ["Technology", "Networking", "Problem-solving"],
+          "education": "Bachelor's in IT or Computer Science",
+          "salary_range": "$55,000 - $110,000"
+        },
+        {
+          "name": "IT Support Specialist",
+          "description": "Provide technical assistance to users and resolve IT issues",
+          "required_skills": ["Technology", "Communication", "Customer service", "Problem-solving"],
+          "education": "Associate's degree or certifications",
+          "salary_range": "$40,000 - $75,000"
+        }
+      ]
+    },
+    {
+      "name": "Design & Creative",
+      "description": "Careers centered on visual design, creativity, and user experience",
+      "careers": [
+        {
+          "name": "Graphic Designer",
+          "description": "Create visual concepts to communicate ideas through art and design",
+          "required_skills": ["Design", "Creativity", "Adobe Suite", "Visual communication"],
+          "education": "Bachelor's in Graphic Design or Fine Arts",
+          "salary_range": "$40,000 - $80,000"
+        },
+        {
+          "name": "UI/UX Designer",
+          "description": "Design user interfaces and enhance user experience for digital products",
+          "required_skills": ["Design", "User research", "Prototyping", "Technology"],
+          "education": "Bachelor's in Design, HCI, or related field",
+          "salary_range": "$60,000 - $120,000"
+        },
+        {
+          "name": "Web Designer",
+          "description": "Create visually appealing and functional websites",
+          "required_skills": ["Design", "HTML/CSS", "Technology", "Creativity"],
+          "education": "Bachelor's in Web Design or self-taught",
+          "salary_range": "$45,000 - $90,000"
+        },
+        {
+          "name": "Digital Artist",
+          "description": "Create digital artwork for various media and platforms",
+          "required_skills": ["Design", "Digital tools", "Creativity", "Technology"],
+          "education": "Bachelor's in Digital Arts or Fine Arts",
+          "salary_range": "$40,000 - $85,000"
+        },
+        {
+          "name": "Product Designer",
+          "description": "Design physical or digital products with focus on functionality and aesthetics",
+          "required_skills": ["Design", "Problem-solving", "Prototyping", "Technology"],
+          "education": "Bachelor's in Industrial Design or Product Design",
+          "salary_range": "$65,000 - $125,000"
+        },
+        {
+          "name": "Game Developer",
+          "description": "Create video games for various platforms",
+          "required_skills": ["Programming", "Design", "Creativity", "Mathematics"],
+          "education": "Bachelor's in Game Development or Computer Science",
+          "salary_range": "$55,000 - $120,000"
+        },
+        {
+          "name": "Creative Technologist",
+          "description": "Bridge creativity and technology to create innovative experiences",
+          "required_skills": ["Design", "Technology", "Programming", "Creativity"],
+          "education": "Bachelor's in related field",
+          "salary_range": "$60,000 - $115,000"
+        },
+        {
+          "name": "Architect",
+          "description": "Design buildings and structures with aesthetic and functional considerations",
+          "required_skills": ["Design", "Mathematics", "Technical drawing", "Problem-solving"],
+          "education": "Bachelor's and Master's in Architecture",
+          "salary_range": "$60,000 - $130,000"
+        },
+        {
+          "name": "Industrial Designer",
+          "description": "Design manufactured products considering usability and aesthetics",
+          "required_skills": ["Design", "Mathematics", "CAD", "Problem-solving"],
+          "education": "Bachelor's in Industrial Design",
+          "salary_range": "$55,000 - $100,000"
+        }
+      ]
+    },
+    {
+      "name": "Business & Finance",
+      "description": "Careers in business analysis, finance, and management",
+      "careers": [
+        {
+          "name": "Business Analyst",
+          "description": "Analyze business processes and recommend improvements",
+          "required_skills": ["Analysis", "Mathematics", "Communication", "Problem-solving"],
+          "education": "Bachelor's in Business Administration or related",
+          "salary_range": "$60,000 - $110,000"
+        },
+        {
+          "name": "Financial Advisor",
+          "description": "Provide financial guidance and investment advice to clients",
+          "required_skills": ["Mathematics", "Communication", "Finance knowledge"],
+          "education": "Bachelor's in Finance or Economics",
+          "salary_range": "$50,000 - $120,000"
+        },
+        {
+          "name": "Management Consultant",
+          "description": "Help organizations improve performance and efficiency",
+          "required_skills": ["Analysis", "Communication", "Problem-solving", "Business acumen"],
+          "education": "Bachelor's or MBA",
+          "salary_range": "$70,000 - $150,000+"
+        },
+        {
+          "name": "Accounting",
+          "description": "Manage financial records and ensure accuracy in financial reporting",
+          "required_skills": ["Mathematics", "Attention to detail", "Analysis"],
+          "education": "Bachelor's in Accounting",
+          "salary_range": "$50,000 - $100,000"
+        },
+        {
+          "name": "Data Analyst",
+          "description": "Interpret data and provide actionable insights",
+          "required_skills": ["Mathematics", "Statistics", "Analysis", "Excel"],
+          "education": "Bachelor's in related field",
+          "salary_range": "$55,000 - $95,000"
+        }
+      ]
+    },
+    {
+      "name": "Marketing & Communications",
+      "description": "Careers focused on marketing, branding, and communication strategies",
+      "careers": [
+        {
+          "name": "Marketing Specialist",
+          "description": "Develop and execute marketing campaigns",
+          "required_skills": ["Communication", "Creativity", "Analysis", "Digital marketing"],
+          "education": "Bachelor's in Marketing or Communications",
+          "salary_range": "$45,000 - $85,000"
+        },
+        {
+          "name": "Marketing Manager",
+          "description": "Lead marketing strategies and manage marketing teams",
+          "required_skills": ["Communication", "Design", "Leadership", "Strategy"],
+          "education": "Bachelor's in Marketing, MBA preferred",
+          "salary_range": "$65,000 - $125,000"
+        },
+        {
+          "name": "Content Creator",
+          "description": "Produce engaging content for various platforms",
+          "required_skills": ["Communication", "Creativity", "Design", "Writing"],
+          "education": "Bachelor's in Communications or related",
+          "salary_range": "$40,000 - $80,000"
+        },
+        {
+          "name": "Brand Strategist",
+          "description": "Develop brand identity and positioning strategies",
+          "required_skills": ["Communication", "Design", "Strategic thinking", "Analysis"],
+          "education": "Bachelor's in Marketing or Business",
+          "salary_range": "$60,000 - $110,000"
+        },
+        {
+          "name": "Sales Representative",
+          "description": "Sell products or services to customers",
+          "required_skills": ["Communication", "Persuasion", "Relationship building"],
+          "education": "High school diploma or Bachelor's degree",
+          "salary_range": "$40,000 - $100,000+ (with commission)"
+        },
+        {
+          "name": "Public Relations",
+          "description": "Manage public image and communications for organizations",
+          "required_skills": ["Communication", "Writing", "Media relations"],
+          "education": "Bachelor's in PR or Communications",
+          "salary_range": "$45,000 - $95,000"
+        }
+      ]
+    },
+    {
+      "name": "Education & Training",
+      "description": "Careers in teaching, training, and educational development",
+      "careers": [
+        {
+          "name": "Teacher",
+          "description": "Educate students in various subjects at different levels",
+          "required_skills": ["Communication", "Helping people", "Subject expertise", "Patience"],
+          "education": "Bachelor's in Education and teaching certification",
+          "salary_range": "$40,000 - $75,000"
+        },
+        {
+          "name": "STEM Teacher",
+          "description": "Teach science, technology, engineering, or mathematics",
+          "required_skills": ["Mathematics", "Communication", "Helping people", "Subject expertise"],
+          "education": "Bachelor's in Education with STEM specialization",
+          "salary_range": "$45,000 - $80,000"
+        },
+        {
+          "name": "Technical Training Specialist",
+          "description": "Train employees on technical systems and software",
+          "required_skills": ["Technology", "Communication", "Helping people", "Training"],
+          "education": "Bachelor's degree or relevant certifications",
+          "salary_range": "$50,000 - $90,000"
+        },
+        {
+          "name": "Educational Consultant",
+          "description": "Advise educational institutions on curriculum and policies",
+          "required_skills": ["Communication", "Analysis", "Education expertise"],
+          "education": "Master's in Education",
+          "salary_range": "$55,000 - $100,000"
+        },
+        {
+          "name": "Corporate Trainer",
+          "description": "Develop and deliver training programs for employees",
+          "required_skills": ["Communication", "Helping people", "Presentation", "Subject expertise"],
+          "education": "Bachelor's degree",
+          "salary_range": "$50,000 - $95,000"
+        }
+      ]
+    },
+    {
+      "name": "Healthcare & Social Services",
+      "description": "Careers focused on health, wellness, and social support",
+      "careers": [
+        {
+          "name": "Healthcare Professional",
+          "description": "Provide medical care and health services",
+          "required_skills": ["Helping people", "Medical knowledge", "Empathy", "Problem-solving"],
+          "education": "Medical degree or nursing degree",
+          "salary_range": "$60,000 - $200,000+ (varies by specialty)"
+        },
+        {
+          "name": "Counselor",
+          "description": "Provide guidance and support for personal or mental health issues",
+          "required_skills": ["Helping people", "Communication", "Empathy", "Active listening"],
+          "education": "Master's in Counseling or Psychology",
+          "salary_range": "$40,000 - $75,000"
+        },
+        {
+          "name": "Social Worker",
+          "description": "Help individuals and families cope with challenges",
+          "required_skills": ["Helping people", "Communication", "Empathy", "Problem-solving"],
+          "education": "Bachelor's or Master's in Social Work",
+          "salary_range": "$40,000 - $70,000"
+        },
+        {
+          "name": "Art Therapist",
+          "description": "Use art to help people express emotions and improve mental health",
+          "required_skills": ["Design", "Helping people", "Empathy", "Psychology"],
+          "education": "Master's in Art Therapy",
+          "salary_range": "$45,000 - $75,000"
+        }
+      ]
+    },
+    {
+      "name": "Customer Service & Support",
+      "description": "Careers centered on customer satisfaction and support",
+      "careers": [
+        {
+          "name": "Customer Service Manager",
+          "description": "Oversee customer service operations and team",
+          "required_skills": ["Communication", "Helping people", "Leadership", "Problem-solving"],
+          "education": "Bachelor's in Business or related",
+          "salary_range": "$45,000 - $85,000"
+        },
+        {
+          "name": "Customer Success Manager",
+          "description": "Ensure customer satisfaction and product adoption",
+          "required_skills": ["Communication", "Technology", "Helping people", "Relationship building"],
+          "education": "Bachelor's degree",
+          "salary_range": "$55,000 - $105,000"
+        }
+      ]
+    },
+    {
+      "name": "Research & Analysis",
+      "description": "Careers focused on research, analysis, and insights",
+      "careers": [
+        {
+          "name": "UX Researcher",
+          "description": "Study user behavior to improve product design",
+          "required_skills": ["Design", "Helping people", "Research", "Analysis"],
+          "education": "Bachelor's or Master's in HCI, Psychology, or related",
+          "salary_range": "$65,000 - $120,000"
+        },
+        {
+          "name": "Data Visualization Specialist",
+          "description": "Create visual representations of complex data",
+          "required_skills": ["Mathematics", "Design", "Analysis", "Technology"],
+          "education": "Bachelor's in related field",
+          "salary_range": "$60,000 - $110,000"
+        },
+        {
+          "name": "Creative Director",
+          "description": "Lead creative vision and manage creative teams",
+          "required_skills": ["Design", "Leadership", "Helping people", "Strategy"],
+          "education": "Bachelor's in Design or related, extensive experience",
+          "salary_range": "$80,000 - $160,000+"
+        }
+      ]
+    }
+  ]
+}

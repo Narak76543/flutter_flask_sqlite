@@ -1,0 +1,37 @@
+{
+  "f1": {
+    "id": "f1",
+    "name": "Good at math",
+    "description": "Strong mathematical and analytical abilities, comfortable with numbers and problem-solving",
+    "category": "analytical",
+    "question": "Are you good at mathematics and enjoy working with numbers?"
+  },
+  "f2": {
+    "id": "f2",
+    "name": "Good at design",
+    "description": "Creative visual thinking, aesthetic sense, and ability to create appealing designs",
+    "category": "creative",
+    "question": "Do you have strong design skills and enjoy creating visual content?"
+  },
+  "f3": {
+    "id": "f3",
+    "name": "Enjoys helping people",
+    "description": "Satisfaction from assisting others, empathy, and desire to make a positive impact",
+    "category": "interpersonal",
+    "question": "Do you enjoy helping people and making a difference in their lives?"
+  },
+  "f4": {
+    "id": "f4",
+    "name": "Likes technology",
+    "description": "Interest in computers, software, digital tools, and technological innovation",
+    "category": "technical",
+    "question": "Are you interested in technology and enjoy working with digital tools?"
+  },
+  "f5": {
+    "id": "f5",
+    "name": "Good communication skills",
+    "description": "Ability to express ideas clearly, listen actively, and connect with others effectively",
+    "category": "interpersonal",
+    "question": "Do you have strong communication skills and enjoy interacting with others?"
+  }
+}
